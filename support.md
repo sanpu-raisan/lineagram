@@ -55,6 +55,10 @@ For a family tree of just a few people, a screenshot prints nicely.
 
 In the Appearance section of the help, choose Light, Dark, or System (follows your device setting). Light is used at first. PDFs are always exported in light colors.
 
+### On the Mac, saving fails with “You don’t have permission”
+
+Security software (such as F-Secure, or products based on it) may be blocking Lineagram from writing files. If Lineagram appears in that software's protection history, allow Lineagram to write files.
+
 ### Buying and restoring the full version
 
 The Files section of the help has the purchase button and Restore Purchases. Buy once and use it on all your iPhone, iPad and Mac signed in with the same Apple Account. On another device, tap Restore Purchases.
