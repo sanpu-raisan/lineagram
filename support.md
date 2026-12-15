@@ -39,11 +39,11 @@ With the full version, save the family tree as a file (Save Family Tree As… in
 
 ### What is the file format?
 
-The extension is .itsv4plg, and the contents are plain-text YAML. With the full version, .yaml files can be opened too (on the Mac, with Open With). A file with contradictions is not opened; the reasons are listed instead.
+The extension is .lineagram, and the contents are plain-text YAML. With the full version, .yaml files can be opened too (on the Mac, with Open With). A file with contradictions is not opened; the reasons are listed instead.
 
 ### Can a generative AI write a family tree file for me?
 
-With the full version, use Save Guide for AI… or Copy Guide for AI in the Files section of the help to get instructions, in English, that explain to a generative AI how to write a file this app can open. Give them to the AI together with what you know about your family, then save its answer as a file (extension .itsv4plg) and open it. The app itself never communicates with any AI.
+With the full version, use Save Guide for AI… or Copy Guide for AI in the Files section of the help to get instructions, in English, that explain to a generative AI how to write a file this app can open. Give them to the AI together with what you know about your family, then save its answer as a file (extension .lineagram) and open it. The app itself never communicates with any AI.
 
 ### How do I print on a large sheet?
 
