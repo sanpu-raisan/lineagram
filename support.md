@@ -43,7 +43,7 @@ The extension is .lineagram, and the contents are plain-text YAML. With the full
 
 ### Can a generative AI write a family tree file for me?
 
-With the full version, use Save Guide for AI… or Copy Guide for AI in the Files section of the help to get instructions, in English, that explain to a generative AI how to write a file this app can open. Give them to the AI together with what you know about your family, then save its answer as a file (extension .lineagram) and open it. The app itself never communicates with any AI.
+With the full version, use Save Prompt for AI… or Copy Prompt for AI in the Files section of the help to get a prompt, in English, that explains to a generative AI how to write a file this app can open. Give it to the AI together with what you know about your family, then save its answer as a file (extension .lineagram) and open it. The app itself never communicates with any AI.
 
 ### How do I print on a large sheet?
 
