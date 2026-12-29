@@ -8,6 +8,7 @@ permalink: /
 
 A family tree app for iPhone, iPad and Mac that lays out large family trees automatically.
 
+- [The family of Queen Victoria: free poster PDF](royal/)
 - [Support](support/)
 - [Privacy Policy](privacy/)
 
