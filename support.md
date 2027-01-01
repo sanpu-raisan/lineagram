@@ -23,6 +23,12 @@ To get started, double-tap an empty area on the canvas to add a person, enter a 
 
 In the view for a new person, leave the name empty, enter the two people in the parent fields and tap ✓. This creates a couple without children, with the two as parents.
 
+### How do I enter half-siblings?
+
+Enter them as a new person, not from a dashed circle next to their siblings. Double-tap an empty area on the canvas (on the Mac, double-click) to open the view for a new person. Enter the name and that child's two parents, and tap ✓. For example, if A and B have a child and you are adding a child of A and C, enter A and C in the parent fields. If you don't know who C is, leave the field empty.
+
+If you change the parents in a sibling's view, they change for all the siblings. If you added someone to the same siblings by mistake, delete that person and tap ✓, then enter them again as described above. If that person has children, also enter them again in the parent fields in the children's views.
+
 ### Doesn't the app distinguish between men and women?
 
 No. The app doesn't deal with gender. Whom you make a parent, and which parent you write on top, are drawn just as you enter them. Same-sex couples and same-sex parents are drawn as is.
