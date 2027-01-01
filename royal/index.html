@@ -73,9 +73,13 @@
   .poster figure a { padding: 16px; }
   figcaption { color: var(--sub); font-size: 15px; line-height: 1.5; margin-top: 10px; }
 
+  .app-store { display: inline-block; margin: 14px 0; }
+  .app-store img { display: block; width: 156px; height: auto; }
+
   footer { margin-top: 72px; padding-bottom: 48px; font-size: 15px; color: var(--sub); }
   footer::before { content: ""; display: block; border-top: 1px solid var(--rule); margin-bottom: 22px; }
   footer a { color: inherit; margin-right: 1.4em; }
+  footer p { margin: 12px 0 0; font-size: 13px; }
 
   /* iPad の縦向きなどでは、文と拡大図を縦に並べる。 */
   @media (max-width: 960px) {
@@ -131,11 +135,13 @@
   <section>
     <h2>Made with Lineagram</h2>
     <p>Enter names and parents, and your family tree draws itself. Free to create and edit, with no limit on people. PDF export and the AI prompt are paid features.</p>
-    <p><strong>Coming to iPhone and iPad on January 1, 2027. Mac soon.</strong></p>
+    <a class="app-store" href="https://apps.apple.com/app/id6846625362"><img src="files/app_store_badge.svg" alt="Download on the App Store" width="156" height="52"></a>
+    <p>Free to create and edit. AI and PDF are paid features. For iPhone and iPad. Mac soon.</p>
   </section>
 </main>
 <footer>
   <a href="../support/">Support</a><a href="../privacy/">Privacy Policy</a>© 2026 Sanpu Raisan
+  <p>Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
 </footer>
 </body>
 </html>
